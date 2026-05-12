@@ -1,0 +1,1000 @@
+﻿05-12 01:15:50.565  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:15:50.598   873  2311 W ContentProviderHelper: Slow operation: 53ms so far, now at getContentProviderImpl: done!
+05-12 01:15:50.605  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:15:50.668  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:15:50.708  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:15:50.801 32226 32545 W macarebygroupce: Verification of void okhttp3.internal.http2.Hpack$Writer.writeHeaders(java.util.List) took 123.983ms (2218.04 bytecodes/s) (0B arena alloc)
+05-12 01:15:50.865  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:15:51.039  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:15:51.261  2164  2164 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:15:51.343  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:15:51.376  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:15:51.433   873   917 I ActivityManager: Process PhantomProcessRecord {9842d47 32534:873:crash_dump64/1000} died
+05-12 01:15:51.741  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:15:51.997  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:15:52.020   873   873 W Looper  : Slow delivery took 235ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=1
+05-12 01:15:52.153   873   902 W Looper  : Slow dispatch took 1384ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1c51081 m=0
+05-12 01:15:52.207 19396 19396 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+05-12 01:15:52.220   873   902 I Choreographer: Skipped 184 frames!  The application may be doing too much work on its main thread.
+05-12 01:15:52.239  1644 25445 W libbinder.Binder: Binder transaction to android.content.IContentProvider code 21 took 1465ms. Data bytes: 372 Reply bytes: 168 Flags: 18
+05-12 01:15:52.251   873  2311 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:52.256   873  1976 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 6830ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:15:52.264   873  2352 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:52.541   873  2179 I HWUI    : Davey! duration=3686ms; Flags=0, FrameTimelineVsyncId=1694292, IntendedVsync=113748831184864, Vsync=113749947851486, InputEventId=91604888, HandleInputStart=113749968641773, AnimationStart=113750175896173, PerformTraversalsStart=113750176175973, DrawStart=113750176367173, FrameDeadline=113748847851530, FrameStartTime=113749949479773, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113750389916773, SyncStart=113751421505773, IssueDrawCommandsStart=113751421829773, SwapBuffers=113753479031773, FrameCompleted=113753549602373, DequeueBufferDuration=41000, QueueBufferDuration=5853200, GpuCompleted=113753549602373, SwapBuffersCompleted=113753486793273, DisplayPresentTime=288234774265398304, CommandSubmissionCompleted=113753479031773, 
+05-12 01:15:52.692   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+05-12 01:15:52.718   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+05-12 01:15:52.743   873  1066 D InetDiagMessage: Destroyed live tcp sockets for uids={10170} in 53ms
+05-12 01:15:52.745   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+05-12 01:15:52.839   873   902 W Looper  : Slow dispatch took 619ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:52.903   873   902 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
+05-12 01:15:52.957   873  2179 I HWUI    : Davey! duration=3381ms; Flags=0, FrameTimelineVsyncId=1694418, IntendedVsync=113750181195911, Vsync=113753247862455, InputEventId=685768274, HandleInputStart=113753297174873, AnimationStart=113753297243073, PerformTraversalsStart=113753297570673, DrawStart=113753487990973, FrameDeadline=113750197862577, FrameStartTime=113753258575973, FrameInterval=16666665, WorkloadTarget=16666666, SyncQueued=113753489444573, SyncStart=113753869064773, IssueDrawCommandsStart=113753877846073, SwapBuffers=113753885326073, FrameCompleted=113753942158273, DequeueBufferDuration=50600, QueueBufferDuration=1327900, GpuCompleted=113753942158273, SwapBuffersCompleted=113753925401573, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=113753885326073, 
+05-12 01:15:52.958   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+05-12 01:15:52.959   873  1066 D InetDiagMessage: Destroyed live tcp sockets for uids={20170} in 215ms
+05-12 01:15:53.179   873   902 W Looper  : Slow dispatch took 277ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:53.181   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+05-12 01:15:53.182   873   902 D CoreBackPreview: Window{c2288e9 u0 Application Not Responding: system}: Setting back callback null
+05-12 01:15:53.191   873  1976 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+05-12 01:15:53.254   873  1976 I HWUI    : Davey! duration=841ms; Flags=0, FrameTimelineVsyncId=1694448, IntendedVsync=113753314518018, Vsync=113753931184623, InputEventId=0, HandleInputStart=113753942096773, AnimationStart=113753942158273, PerformTraversalsStart=113753942568373, DrawStart=113754134642173, FrameDeadline=113754197851275, FrameStartTime=113753941639473, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113754134874773, SyncStart=113754217081973, IssueDrawCommandsStart=113754217260473, SwapBuffers=113754218971773, FrameCompleted=113754237901873, DequeueBufferDuration=47300, QueueBufferDuration=360300, GpuCompleted=113754237901873, SwapBuffersCompleted=113754220706573, DisplayPresentTime=297242110986553043, CommandSubmissionCompleted=113754218971773, 
+05-12 01:15:53.256   873  1976 I HWUI    : Davey! duration=735ms; Flags=0, FrameTimelineVsyncId=1694448, IntendedVsync=113753314518018, Vsync=113753931184623, InputEventId=0, HandleInputStart=113753942096773, AnimationStart=113753942158273, PerformTraversalsStart=113753942568373, DrawStart=113753943667873, FrameDeadline=113753964529051, FrameStartTime=113753941639473, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113753944119473, SyncStart=113754132178273, IssueDrawCommandsStart=113754132420573, SwapBuffers=113754134240873, FrameCompleted=113754237807473, DequeueBufferDuration=53600, QueueBufferDuration=470100, GpuCompleted=113754237807473, SwapBuffersCompleted=113754211190373, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=113754134240873, 
+05-12 01:15:53.260   873  2405 D HWUI    : endAllActiveAnimators on 0x7abb4701f890 (RippleDrawable) with handle 0x7abb3714bd30
+05-12 01:15:53.266   873   873 W Looper  : Drained
+05-12 01:15:53.302   873   902 W Looper  : Slow dispatch took 121ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.AppNotRespondingDialog$1 c=null m=2
+05-12 01:15:53.340   873  2311 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 56
+05-12 01:15:53.349   602   721 D AudioFlinger: mixer(0x729390551790) throttle end: throttle time(15)
+05-12 01:15:53.389   873   904 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+05-12 01:15:53.464   873   902 W Looper  : Drained
+05-12 01:15:53.517  1644 25445 W libbinder.Binder: Binder transaction to android.content.IContentProvider code 1 took 1087ms. Data bytes: 1972 Reply bytes: 684 Flags: 18
+05-12 01:15:53.518   602   721 D AudioFlinger: mixer(0x729390551790) throttle end: throttle time(8)
+05-12 01:15:53.557   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:53.557   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:53.659   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:53.660   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:53.718 32226 32259 I macarebygroupce: Background concurrent mark compact GC freed 560KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4844KB/9689KB, paused 7.372ms,3.093ms total 1.337s
+05-12 01:15:53.840   321   321 I tombstoned: intercept for pid 1331 and type kDebuggerdJavaBacktrace terminated: due to timeout
+05-12 01:15:53.856   873   907 E system_server: libdebuggerd_client: tombstoned reported failure: 
+05-12 01:15:53.872   873   902 W Looper  : Slow dispatch took 215ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:53.883   873  1976 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:53.922   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:53.923   873  1976 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:53.956   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:53.999   321   321 I tombstoned: received crash request for pid 1331
+05-12 01:15:54.062   873   902 W Looper  : Slow dispatch took 137ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:54.090   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.090   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:54.143   873   907 W ActivityManager: Dumping Java threads failed, initiating native stack dump.
+05-12 01:15:54.281   873   902 W Looper  : Slow dispatch took 180ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:54.285   321   321 E tombstoned: Traces for pid 1331 written to: trace_03
+05-12 01:15:54.301   873   902 W Looper  : Slow delivery took 211ms android.ui app=system_server main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=null m=40
+05-12 01:15:54.322   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.323   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:54.198   873   873 W watchdog: type=1400 audit(0.0:3209): avc:  denied  { read } for  name="transactions" dev="binder" ino=1048588 scontext=u:r:system_server:s0 tcontext=u:object_r:binderfs_logs_transactions:s0 tclass=file permissive=0
+05-12 01:15:54.432  1331  1337 I m.android.phone: Wrote stack traces to tombstoned
+05-12 01:15:54.493   873  2352 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:54.496   873  2352 W UriGrantsManagerService: No permission grants found for com.google.android.apps.photos
+05-12 01:15:54.570   873   907 E android.os.Debug: Failed to get binder state info for pid: 1331 status: -2: Success
+05-12 01:15:54.571   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.571   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:54.627   873   907 I system_server: libdebuggerd_client: started dumping process 1331
+05-12 01:15:54.658   321   321 I tombstoned: registered intercept for pid 1331 and type kDebuggerdNativeBacktrace
+05-12 01:15:54.660  1331  1331 I libc    : Requested dump for pid 1331 (m.android.phone)
+05-12 01:15:54.754   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.754   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:54.795   321   321 I tombstoned: received crash request for pid 873
+05-12 01:15:54.828   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+05-12 01:15:54.829   873   902 D CoreBackPreview: Window{3eaf046 u0 Application Not Responding: com.example.mamacarebygroupce}: Setting back callback null
+05-12 01:15:54.860   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.861   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:54.871   321   321 E tombstoned: Traces for pid 873 written to: trace_04
+05-12 01:15:54.872   873   884 I system_server: Wrote stack traces to tombstoned
+05-12 01:15:54.920   873   884 I system_server: Thread[2,tid=884,WaitingInMainSignalCatcherLoop,Thread*=0x7abb8700d010,peer=0x2006fd0,"Signal Catcher"]: reacting to signal 3
+05-12 01:15:54.921   873   884 I system_server: 
+05-12 01:15:54.989   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:54.990   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.002   873  2352 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 56
+05-12 01:15:55.002   873  2405 D HWUI    : endAllActiveAnimators on 0x7abb470ab8d0 (RippleDrawable) with handle 0x7abb37082b20
+05-12 01:15:55.022   873   902 W Looper  : Drained
+05-12 01:15:55.023   873   902 W Looper  : Slow dispatch took 194ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.AppNotRespondingDialog$1 c=null m=2
+05-12 01:15:55.136   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.160   602   721 D AF::Track: interceptBuffer: took 579us to intercept 0 tracks
+05-12 01:15:55.166   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.221   873   902 W Looper  : Slow dispatch took 108ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:55.301   602   721 D AudioFlinger: mixer(0x729390551790) throttle end: throttle time(4)
+05-12 01:15:55.388   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.388   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.431   873  1003 D ActivityManager: freezing 32201 com.google.android.apps.photos
+05-12 01:15:55.450 32572 32572 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:15:55.492   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.492   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.616   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.619   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.628   873   902 W Looper  : Slow dispatch took 159ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:15:55.809   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.809   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:55.928   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:55.929   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:56.009   873   873 W Looper  : Slow delivery took 915ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=android.util.ListenerGroup$$ExternalSyntheticLambda4@ea28bb1 m=0
+05-12 01:15:56.022   873  1023 I ImeTracker: com.example.mamacarebygroupce:92f09b65: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+05-12 01:15:56.140   873  1003 D ActivityManager: Reschedule freeze for process 32201 com.google.android.apps.photos (outstanding txns), timeout=2140
+05-12 01:15:56.151   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:56.153   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:56.320   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:56.321   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:56.355 32226 32226 D InsetsController: hide(ime())
+05-12 01:15:56.356 32226 32226 I ImeTracker: com.example.mamacarebygroupce:92f09b65: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+05-12 01:15:56.356   873   873 W Looper  : Slow dispatch took 332ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@491dc17 m=0
+05-12 01:15:56.584   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:56.586   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:56.637  1344  2121 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.nexuslauncher/shared_prefs/com.android.launcher3.device.prefs.xml: [<1: 0, <2: 0, <4: 0, <8: 4, <16: 43, <32: 55, <64: 35, <128: 23, <256: 15, <512: 3, <1024: 4, <2048: 2, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+05-12 01:15:56.686   873   907 E system_server: libdebuggerd_client: failed to read status response from tombstoned: Try again
+05-12 01:15:56.734   321   321 I tombstoned: intercept for pid 1331 and type kDebuggerdNativeBacktrace terminated: due to input
+05-12 01:15:57.021 32226 32226 W macarebygroupce: Verification of void androidx.compose.ui.platform.WindowInfoImpl.<clinit>() took 224.043ms (107.12 bytecodes/s) (0B arena alloc)
+05-12 01:15:57.412   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:57.417   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:57.452   873   907 W ActivityManager: Native stack dump failed!
+05-12 01:15:57.470   873   907 E ActivityManager: Aborting stack trace dump (current firstPid=1331); deadline exceeded.
+05-12 01:15:58.053   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:58.068   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:58.154   873   873 W Looper  : Slow dispatch took 116ms main app=system_server main=true group=FOREGROUND h=com.android.server.accessibility.AccessibilityManagerService$MainHandler c=<recycled PooledLambda@223cc0d> m=0
+05-12 01:15:58.399  1344  1344 I Choreographer: Skipped 94 frames!  The application may be doing too much work on its main thread.
+05-12 01:15:58.697   554 32570 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:15:58.704   554 32570 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:15:58.976  3293  3293 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+05-12 01:15:59.057  3293  3293 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+05-12 01:15:59.073  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->hlv, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->guu, ltj->lse, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fwu, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fum, ltj->jtc, ltj->lfm, ltj->lsn, ltj->nuz, ltj->jtc, ltj->jup, ltj->ngp, ltj->jtc, ltj->kya, ltj->jqp] takes 75ms
+05-12 01:15:59.117   554  3287 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 9416640
+05-12 01:15:59.117   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+05-12 01:15:59.157  3293  3293 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.example.mamacarebygroupce, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+05-12 01:15:59.243  1344  1465 I HWUI    : Davey! duration=2123ms; Flags=0, FrameTimelineVsyncId=1694912, IntendedVsync=113757497851184, Vsync=113757631184512, InputEventId=0, HandleInputStart=113757836999273, AnimationStart=113757839884373, PerformTraversalsStart=113758276198673, DrawStart=113758344002873, FrameDeadline=113757514517850, FrameStartTime=113757643299473, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113758344172673, SyncStart=113758671125073, IssueDrawCommandsStart=113759029186073, SwapBuffers=113759706965373, FrameCompleted=113759948044773, DequeueBufferDuration=509800, QueueBufferDuration=68771900, GpuCompleted=113759797029473, SwapBuffersCompleted=113759948044773, DisplayPresentTime=0, CommandSubmissionCompleted=113759706965373, 
+05-12 01:15:59.402   554 32570 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+05-12 01:15:59.429 32226 32226 W macarebygroupce: Verification of boolean androidx.compose.ui.node.DistanceAndFlags.isInExpandedBounds-impl(long) took 146.895ms (88.50 bytecodes/s) (0B arena alloc)
+05-12 01:15:59.432   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+05-12 01:15:59.472   873  1976 I ImeTracker: system_server:2a394d89: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+05-12 01:15:59.490   873   873 W Looper  : Drained
+05-12 01:15:59.787  3293  3293 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+05-12 01:15:59.945   873  1976 W libbinder.Binder: Binder transaction to com.android.internal.inputmethod.IInputMethodPrivilegedOperations code 2 took 1139ms. Data bytes: 176 Reply bytes: 0 Flags: 17
+05-12 01:15:59.977  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->hlv, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->guu, ltj->lse, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fwu, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fum, ltj->jtc, ltj->lfm, ltj->lsn, ltj->nuz, ltj->jtc, ltj->jup, ltj->ngp, ltj->jtc, ltj->kya, ltj->jqp] takes 470ms
+05-12 01:16:00.064   873   904 I ImeTracker: system_server:2a394d89: onCancelled at PHASE_SERVER_SHOULD_HIDE
+05-12 01:16:00.064  1644 25445 W libbinder.Binder: Binder transaction to android.content.IContentProvider code 1 took 4636ms. Data bytes: 1784 Reply bytes: 684 Flags: 18
+05-12 01:16:00.244   873   873 W Looper  : Slow dispatch took 699ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@da5246e m=0
+05-12 01:16:00.532   873  1003 D ActivityManager: freezing 32201 com.google.android.apps.photos
+05-12 01:16:00.572   873  1003 D ActivityManager: Reschedule freeze for process 32201 com.google.android.apps.photos (outstanding txns), timeout=1000
+05-12 01:16:00.603   873  1976 W PackageConfigPersister: App-specific configuration not found for packageName: com.example.mamacarebygroupce and userId: 0
+05-12 01:16:00.604  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->kub] takes 540ms
+05-12 01:16:00.606   873   902 W Looper  : Slow dispatch took 2370ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:00.624   873  2179 W libbinder.Binder: Binder transaction to android.app.IActivityManager code 11 took 1611ms. Data bytes: 88 Reply bytes: 0 Flags: 17
+05-12 01:16:00.691  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->muw, ltj->hip, ltj->muw, ltj->hip] takes 38ms
+05-12 01:16:00.712   873  1014 I InputDispatcher: f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity spent 3969ms processing MotionEvent
+05-12 01:16:00.726   873   902 E ActivityManager: App already has anr dialog: ProcessRecord{68e0aed 873:system/1000}
+05-12 01:16:00.728   873   902 W Looper  : Slow delivery took 2316ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:00.728   873   902 W Looper  : Slow dispatch took 108ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:00.813   873   873 W Looper  : Slow dispatch took 245ms main app=system_server main=true group=FOREGROUND h=com.android.server.alarm.AlarmManagerService$AlarmHandler c=com.android.server.alarm.AlarmManagerService$2$$ExternalSyntheticLambda0@f195346 m=0
+05-12 01:16:00.960   873  1014 I InputDispatcher: f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity spent 4121ms processing MotionEvent
+05-12 01:16:01.149   873   873 W Looper  : Slow delivery took 255ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@7251ea3 m=0
+05-12 01:16:01.625   873  1003 D ActivityManager: freezing 32201 com.google.android.apps.photos
+05-12 01:16:01.642 32226 32226 I Choreographer: Skipped 60 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:02.353   873   902 W Looper  : Slow dispatch took 1607ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.ErrorDialogController$$ExternalSyntheticLambda5@deaf693 m=0
+05-12 01:16:02.837  1177  1394 W Looper  : Slow delivery took 1411ms BroadcastRunning app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@de71e39 m=0
+05-12 01:16:03.015 32576 32576 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdNativeBacktrace
+05-12 01:16:03.076   873   873 W Looper  : Slow dispatch took 305ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=android.util.ListenerGroup$$ExternalSyntheticLambda4@cddf6d0 m=0
+05-12 01:16:03.089   873   901 W Looper  : Slow delivery took 242ms android.fg app=system_server main=false group=FOREGROUND h=android.os.Handler c=com.android.server.net.NetworkManagementService$NetdUnsolicitedEventListener$$ExternalSyntheticLambda3@95a6c9 m=0
+05-12 01:16:03.374 32226 32226 W macarebygroupce: Verification of void androidx.collection.ObjectListKt.<clinit>() took 127.660ms (117.50 bytecodes/s) (0B arena alloc)
+05-12 01:16:03.498   321   321 I tombstoned: received crash request for pid 1331
+05-12 01:16:03.513   321   321 E tombstoned: failed to get crash output for type kDebuggerdNativeBacktrace
+05-12 01:16:03.516 32226 32226 I Choreographer: Skipped 61 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:03.531  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:16:03.548 32576 32576 E libc    : failed to read response to DumpRequest packet: No message of desired type
+05-12 01:16:03.548 32576 32576 I crash_dump64: performing dump of process 1331 (target tid = 1331)
+05-12 01:16:03.852   873   873 W Looper  : Slow dispatch took 148ms main app=system_server main=true group=FOREGROUND h=android.app.ActivityThread$H c=null m=159
+05-12 01:16:04.169  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:16:04.476 32226 32267 I HWUI    : Davey! duration=3747ms; Flags=0, FrameTimelineVsyncId=1694983, IntendedVsync=113761647852525, Vsync=113762647852425, InputEventId=240366746, HandleInputStart=113762712070273, AnimationStart=113762734501173, PerformTraversalsStart=113763535665573, DrawStart=113763538370873, FrameDeadline=113761664519191, FrameStartTime=113762648659573, FrameInterval=16666665, WorkloadTarget=16666666, SyncQueued=113764137931473, SyncStart=113764152007273, IssueDrawCommandsStart=113764161920973, SwapBuffers=113765267993573, FrameCompleted=113765409676673, DequeueBufferDuration=18940900, QueueBufferDuration=40272000, GpuCompleted=113765312788173, SwapBuffersCompleted=113765409676673, DisplayPresentTime=7650889442674893156, CommandSubmissionCompleted=113765267993573, 
+05-12 01:16:04.559 32226 32226 I Choreographer: Skipped 55 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:04.584  1177  1394 W Looper  : Slow dispatch took 1748ms BroadcastRunning app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@fb36c7e m=0
+05-12 01:16:04.598  1331  1351 W libbinder.Binder: Binder transaction to com.android.internal.telephony.ITelephony code 140 took 9054ms. Data bytes: 132 Reply bytes: 0 Flags: 17
+05-12 01:16:04.727 32226 32267 I HWUI    : Davey! duration=1220ms; Flags=0, FrameTimelineVsyncId=1695036, IntendedVsync=113763531184276, Vsync=113764547850902, InputEventId=0, HandleInputStart=113764555788073, AnimationStart=113764555866273, PerformTraversalsStart=113764556250073, DrawStart=113764556688873, FrameDeadline=113765331185491, FrameStartTime=113764554478473, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113764563787373, SyncStart=113765463351273, IssueDrawCommandsStart=113765465334473, SwapBuffers=113765471961073, FrameCompleted=113765651172373, DequeueBufferDuration=57700, QueueBufferDuration=85184300, GpuCompleted=113765600469173, SwapBuffersCompleted=113765651172373, DisplayPresentTime=3760895350641222960, CommandSubmissionCompleted=113765471961073, 
+05-12 01:16:04.842 32226 32554 I HWUI    : Davey! duration=1128ms; Flags=0, FrameTimelineVsyncId=1695066, IntendedVsync=113764681184230, Vsync=113765597850860, InputEventId=0, HandleInputStart=113765624027473, AnimationStart=113765671490673, PerformTraversalsStart=113765680990373, DrawStart=113765681431173, FrameDeadline=113765814522264, FrameStartTime=113765597861373, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113765739495173, SyncStart=113765784051073, IssueDrawCommandsStart=113765784203173, SwapBuffers=113765785785373, FrameCompleted=113765854273073, DequeueBufferDuration=48967400, QueueBufferDuration=413100, GpuCompleted=113765847739873, SwapBuffersCompleted=113765854273073, DisplayPresentTime=7166468868274484341, CommandSubmissionCompleted=113765785785373, 
+05-12 01:16:04.949  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:05.048  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.258   873   901 W Looper  : Drained
+05-12 01:16:05.273 32581 32581 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:16:05.381  1177  1323 W Looper  : Slow dispatch took 1150ms SysUiBg app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.telephony.TelephonyCallback$IPhoneStateListenerStub$$ExternalSyntheticLambda52@1e7c5df m=0
+05-12 01:16:05.441  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.522  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.522   873   901 W Looper  : Slow delivery took 221ms android.fg app=system_server main=false group=FOREGROUND h=android.os.Handler c=com.android.server.power.hint.HintManagerService$MyUidObserver$$ExternalSyntheticLambda0@77741ac m=0
+05-12 01:16:05.555   873   902 W Looper  : Slow dispatch took 3200ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1c51081 m=0
+05-12 01:16:05.588  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.634   873   902 I Choreographer: Skipped 250 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:05.636   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@ad18e75
+05-12 01:16:05.637   873   902 D CoreBackPreview: Window{fb74e15 u0 Application Not Responding: system}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.WindowOnBackInvokedDispatcher$OnBackInvokedCallbackWrapper@81f7e0a, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+05-12 01:16:05.676   873   873 W Looper  : Drained
+05-12 01:16:05.718   873   907 W ProcessCpuTracker: Failed to stat(/proc/32572): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+05-12 01:16:05.718   873   907 W ProcessCpuTracker: Skipping unknown process pid 32572
+05-12 01:16:05.746   873 32584 I DropBoxManagerService: add tag=system_server_pre_watchdog isTagEnabled=true flags=0x6
+05-12 01:16:05.756   873   901 W Looper  : Drained
+05-12 01:16:05.821   873   902 W Looper  : Slow dispatch took 187ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:05.874   873   902 W Looper  : Drained
+05-12 01:16:05.884   873   892 I HWUI    : Davey! duration=4364ms; Flags=1, FrameTimelineVsyncId=1694997, IntendedVsync=113762497850984, Vsync=113766664517484, InputEventId=0, HandleInputStart=113766673827773, AnimationStart=113766673913173, PerformTraversalsStart=113766674098373, DrawStart=113766812711573, FrameDeadline=113762514517650, FrameStartTime=113766672866573, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113766813537673, SyncStart=113766824311873, IssueDrawCommandsStart=113766839621773, SwapBuffers=113766845159473, FrameCompleted=113766872887273, DequeueBufferDuration=54200, QueueBufferDuration=525000, GpuCompleted=113766872887273, SwapBuffersCompleted=113766855963073, DisplayPresentTime=288234774267429888, CommandSubmissionCompleted=113766845159473, 
+05-12 01:16:05.900  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.957  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:05.990  1177  1187 I HWUI    : Davey! duration=950ms; Flags=0, FrameTimelineVsyncId=1695162, IntendedVsync=113765997850844, Vsync=113766331184164, InputEventId=0, HandleInputStart=113766407869273, AnimationStart=113766520937573, PerformTraversalsStart=113766521603473, DrawStart=113766523163973, FrameDeadline=113766014517510, FrameStartTime=113766340104473, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113766523751973, SyncStart=113766559200973, IssueDrawCommandsStart=113766633942573, SwapBuffers=113766882877573, FrameCompleted=113766983816673, DequeueBufferDuration=62000, QueueBufferDuration=1493500, GpuCompleted=113766983816673, SwapBuffersCompleted=113766939362173, DisplayPresentTime=0, CommandSubmissionCompleted=113766882877573, 
+05-12 01:16:06.008  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:06.018  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:06.052  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:06.069   873   902 W Looper  : Slow dispatch took 108ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:06.239  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+05-12 01:16:06.243  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_261434100000.apk has no usable artifacts
+05-12 01:16:06.244  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+05-12 01:16:06.255  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+05-12 01:16:06.265   873   928 D AppOpHistoryHelper: MetricHandler reporting 4 records.
+05-12 01:16:06.549  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+05-12 01:16:06.608  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+05-12 01:16:06.626   873   902 W Looper  : Slow dispatch took 390ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:06.627   873   902 W Looper  : Slow delivery took 390ms android.ui app=system_server main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=null m=25
+05-12 01:16:06.653  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261434100000.apk has no usable artifacts
+05-12 01:16:06.675  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261434100800.apk has no usable artifacts
+05-12 01:16:06.761  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:16:06.818   873   902 W Looper  : Slow dispatch took 191ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:06.935   873   902 W Looper  : Slow dispatch took 102ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1c51081 m=0
+05-12 01:16:07.088  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:07.180  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:07.212   873   892 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=113768054 mSleepTimeMs=18942 mIdleTimeMs=6314 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[451, 1353, 2706, 3608, 4059],mRxTimeMs=4059}]}
+05-12 01:16:07.236   873   902 W Looper  : Drained
+05-12 01:16:07.365  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:16:07.449  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:16:07.488   873   873 W Looper  : Slow dispatch took 207ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@b31bb89 m=0
+05-12 01:16:07.569  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:07.574  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.593  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.613  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.618  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.686  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:07.819  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.823  2164  5151 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:16:07.831  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:16:07.833  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.838   873  2184 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 56
+05-12 01:16:07.884  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:07.920   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+05-12 01:16:07.921   873   902 D CoreBackPreview: Window{fb74e15 u0 Application Not Responding: system}: Setting back callback null
+05-12 01:16:07.927   602   721 D AF::Track: interceptBuffer: took 2245us to intercept 0 tracks
+05-12 01:16:08.024  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:08.047  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:08.057   602   721 D AF::Track: interceptBuffer: took 889us to intercept 0 tracks
+05-12 01:16:08.148  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+05-12 01:16:08.256  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_261434100000.apk has no usable artifacts
+05-12 01:16:08.303   873  2405 D HWUI    : endAllActiveAnimators on 0x7abb4707bac0 (RippleDrawable) with handle 0x7abb371dbd90
+05-12 01:16:08.336  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+05-12 01:16:08.347  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+05-12 01:16:08.427  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:16:08.511  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+05-12 01:16:08.536  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+05-12 01:16:08.669   873   904 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+05-12 01:16:08.794   873   902 W Looper  : Slow dispatch took 895ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.AppNotRespondingDialog$1 c=null m=2
+05-12 01:16:08.832  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261434100000.apk has no usable artifacts
+05-12 01:16:08.912   873   902 I Choreographer: Skipped 65 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:08.918  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261434100800.apk has no usable artifacts
+05-12 01:16:08.979  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:16:09.005   873   902 W Looper  : Slow delivery took 971ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:09.006   873   902 W Looper  : Slow dispatch took 209ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:09.216  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:09.360   873  2311 W FastPrintWriter: Write failure
+05-12 01:16:09.360   873  2311 W FastPrintWriter: java.io.IOException: write failed: EPIPE (Broken pipe)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.flushBytesLocked(FastPrintWriter.java:355)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.flushLocked(FastPrintWriter.java:378)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.appendLocked(FastPrintWriter.java:343)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.write(FastPrintWriter.java:601)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:507)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.util.IndentingPrintWriter.write(IndentingPrintWriter.java:238)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:507)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.IndentingPrintWriter.write(IndentingPrintWriter.java:114)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.IndentingPrintWriter.write(IndentingPrintWriter.java:89)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:559)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.append(PrintWriter.java:1089)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.append(PrintWriter.java:61)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.appendJustified(Formatter.java:3253)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.print(Formatter.java:3243)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.printString(Formatter.java:3216)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.print(Formatter.java:3093)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.util.Formatter.format(Formatter.java:2704)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.format(PrintWriter.java:992)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at java.io.PrintWriter.printf(PrintWriter.java:889)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpFileStatuses(DumpHelper.java:199)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpSecondaryDex(DumpHelper.java:167)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpPackage(DumpHelper.java:134)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.art.ArtManagerLocal.dumpPackage(ArtManagerLocal.java:1142)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.pm.DexOptHelper.dumpDexoptState(DexOptHelper.java:176)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.pm.ComputerEngine.dump(ComputerEngine.java:3122)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.pm.DumpHelper.doDump(DumpHelper.java:527)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.dump(PackageManagerService.java:6759)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.os.Binder.doDump(Binder.java:1104)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.os.Binder.dump(Binder.java:1094)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.os.Binder.onTransact(Binder.java:940)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4666)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6705)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.os.Binder.execTransactInternal(Binder.java:1478)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at android.os.Binder.execTransact(Binder.java:1418)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: Caused by: android.system.ErrnoException: write failed: EPIPE (Broken pipe)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.Linux.writeBytes(Native Method)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.Linux.write(Linux.java:338)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:954)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:448)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+05-12 01:16:09.360   873  2311 W FastPrintWriter: 	... 35 more
+05-12 01:16:09.891   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:09.956   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:10.037   615   636 E libbinder.IPCThreadState: binder thread pool (4 threads) starved for 695 ms
+05-12 01:16:10.239   873   902 W Looper  : Slow dispatch took 530ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1c51081 m=0
+05-12 01:16:10.241  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:10.248  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:16:10.301   873  2311 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 14755ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:16:10.305   873   902 I Choreographer: Skipped 77 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:10.311  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:16:10.393  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:10.412  2164  5151 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:16:10.419   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:10.420   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:10.421  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:16:10.436  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:16:10.597   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:10.600   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:10.603   873  1023 I ImeTracker: com.example.mamacarebygroupce:dcb83e37: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+05-12 01:16:10.685 32226 32226 D InsetsController: hide(ime())
+05-12 01:16:10.689 32226 32226 I ImeTracker: com.example.mamacarebygroupce:dcb83e37: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+05-12 01:16:10.730   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:10.745   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:10.927   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:10.928   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:11.101   873   873 W Looper  : Slow dispatch took 173ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@883ca76 m=0
+05-12 01:16:11.197   554  3287 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 9440576
+05-12 01:16:11.197   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+05-12 01:16:11.229   554 32590 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:11.229   554 32590 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:11.229   554 32590 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+05-12 01:16:11.321   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+05-12 01:16:11.327  3293  3293 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+05-12 01:16:11.411  3293  3293 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+05-12 01:16:11.442   873   902 W Looper  : Slow dispatch took 130ms android.ui app=system_server main=false group=TOP_APP h=android.view.GestureDetector$GestureHandler c=null m=3
+05-12 01:16:11.463   873   873 W Looper  : Slow delivery took 373ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=1
+05-12 01:16:11.477   873   873 W Looper  : Slow dispatch took 247ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=1
+05-12 01:16:11.482  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->hlv, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->guu, ltj->lse, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fwu, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fum, ltj->jtc, ltj->lfm, ltj->lsn, ltj->nuz, ltj->jtc, ltj->jup, ltj->ngp, ltj->jtc, ltj->kya, ltj->jqp] takes 146ms
+05-12 01:16:11.635  3293  3293 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.example.mamacarebygroupce, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+05-12 01:16:11.676  3293  3293 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+05-12 01:16:11.684  3293  3293 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [ltj->hlv, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->jtc, ltj->guu, ltj->lse, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fwu, ltj->jtc, ltj->jtc, ltj->jtc, ltj->fum, ltj->jtc, ltj->lfm, ltj->lsn, ltj->nuz, ltj->jtc, ltj->jup, ltj->ngp, ltj->jtc, ltj->kya, ltj->jqp] takes 37ms
+05-12 01:16:11.707   873   893 W PackageConfigPersister: App-specific configuration not found for packageName: com.example.mamacarebygroupce and userId: 0
+05-12 01:16:11.797  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:16:12.000  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:16:12.111 32226 32558 I HWUI    : Davey! duration=1173ms; Flags=0, FrameTimelineVsyncId=1695745, IntendedVsync=113771764517280, Vsync=113771881183942, InputEventId=805470306, HandleInputStart=113771894187173, AnimationStart=113771894831573, PerformTraversalsStart=113772672181173, DrawStart=113772673484873, FrameDeadline=113771781183946, FrameStartTime=113771882795373, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113772823441973, SyncStart=113772824141373, IssueDrawCommandsStart=113772827411873, SwapBuffers=113772857162073, FrameCompleted=113772939028573, DequeueBufferDuration=57300, QueueBufferDuration=507800, GpuCompleted=113772939028573, SwapBuffersCompleted=113772869158873, DisplayPresentTime=3472604502205688178, CommandSubmissionCompleted=113772857162073, 
+05-12 01:16:12.154   873  1976 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 6839ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:16:12.381 32226 32226 W macarebygroupce: Verification of kotlin.Unit com.example.mamacarebygroupce.ui.screens.LoginScreenKt.LoginScreen$lambda$37$lambda$33(com.example.mamacarebygroupce.data.AppStrings, com.example.mamacarebygroupce.data.UserViewModel, kotlin.jvm.functions.Function0, long, androidx.compose.runtime.MutableState, androidx.compose.runtime.MutableState, androidx.compose.runtime.MutableState, androidx.compose.runtime.MutableState, androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int) took 215.308ms (11927.09 bytecodes/s) (0B arena alloc)
+05-12 01:16:13.258 32226 32226 W macarebygroupce: Verification of androidx.compose.foundation.ScrollState androidx.compose.foundation.ScrollKt.rememberScrollState(int, androidx.compose.runtime.Composer, int, int) took 183.177ms (638.72 bytecodes/s) (0B arena alloc)
+05-12 01:16:13.313   873   902 W Looper  : Slow dispatch took 247ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:13.453 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.Modifier androidx.compose.foundation.ScrollKt.scroll(androidx.compose.ui.Modifier, androidx.compose.foundation.ScrollState, boolean, androidx.compose.foundation.gestures.FlingBehavior, boolean, boolean, boolean, androidx.compose.foundation.OverscrollEffect) took 156.329ms (364.62 bytecodes/s) (0B arena alloc)
+05-12 01:16:13.654 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.Modifier androidx.compose.foundation.ScrollKt.verticalScroll$default(androidx.compose.ui.Modifier, androidx.compose.foundation.ScrollState, androidx.compose.foundation.OverscrollEffect, boolean, androidx.compose.foundation.gestures.FlingBehavior, boolean, int, java.lang.Object) took 172.326ms (185.69 bytecodes/s) (0B arena alloc)
+05-12 01:16:13.685  1331  1351 W libbinder.Binder: Binder transaction to com.android.internal.telephony.ITelephony code 97 took 1244ms. Data bytes: 104 Reply bytes: 8 Flags: 18
+05-12 01:16:13.849  1177  1323 W Looper  : Slow dispatch took 1753ms SysUiBg app=com.android.systemui main=false group=FOREGROUND h=android.os.Handler c=android.telephony.TelephonyCallback$IPhoneStateListenerStub$$ExternalSyntheticLambda52@65981d5 m=0
+05-12 01:16:13.975 32226 32226 W macarebygroupce: Verification of void androidx.compose.foundation.ScrollState.<init>(int) took 149.478ms (434.85 bytecodes/s) (0B arena alloc)
+05-12 01:16:14.839 32226 32226 W macarebygroupce: Verification of androidx.compose.runtime.saveable.Saver androidx.compose.runtime.saveable.RememberSaveableKt.mutableStateSaver(androidx.compose.runtime.saveable.Saver) took 230.170ms (117.30 bytecodes/s) (0B arena alloc)
+05-12 01:16:15.238 32226 32226 W macarebygroupce: Verification of kotlinx.coroutines.sync.Mutex androidx.compose.foundation.MutatorMutex.access$getMutex$p(androidx.compose.foundation.MutatorMutex) took 108.039ms (27.77 bytecodes/s) (0B arena alloc)
+05-12 01:16:15.517 32592 32592 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:16:15.752   873   902 W Looper  : Slow dispatch took 2225ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.ErrorDialogController$$ExternalSyntheticLambda5@7a6e57b m=0
+05-12 01:16:16.016   873   873 W Looper  : Slow dispatch took 211ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=android.util.ListenerGroup$$ExternalSyntheticLambda4@41d5f98 m=0
+05-12 01:16:16.049   873   902 W Looper  : Slow dispatch took 223ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.BaseErrorDialog$2 c=null m=1
+05-12 01:16:16.173   873   902 I Choreographer: Skipped 90 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:16.367   873   873 W Looper  : Slow dispatch took 343ms main app=system_server main=true group=FOREGROUND h=com.android.server.alarm.AlarmManagerService$AlarmHandler c=null m=7
+05-12 01:16:16.450 32226 32226 W macarebygroupce: Verification of void androidx.compose.material3.TextFieldDefaults.Container-4EFweAY(boolean, boolean, androidx.compose.foundation.interaction.InteractionSource, androidx.compose.ui.Modifier, androidx.compose.material3.TextFieldColors, androidx.compose.ui.graphics.Shape, float, float, androidx.compose.runtime.Composer, int, int) took 177.114ms (3280.37 bytecodes/s) (0B arena alloc)
+05-12 01:16:16.506   873   873 W Looper  : Slow dispatch took 138ms main app=system_server main=true group=FOREGROUND h=android.app.ActivityThread$H c=null m=159
+05-12 01:16:16.633 32226 32226 W macarebygroupce: Verification of void androidx.compose.material3.TextFieldDefaults.DecorationBox(java.lang.String, kotlin.jvm.functions.Function2, boolean, boolean, androidx.compose.ui.text.input.VisualTransformation, androidx.compose.foundation.interaction.InteractionSource, boolean, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, androidx.compose.ui.graphics.Shape, androidx.compose.material3.TextFieldColors, androidx.compose.foundation.layout.PaddingValues, kotlin.jvm.functions.Function2, androidx.compose.runtime.Composer, int, int, int) took 136.450ms (9468.65 bytecodes/s) (0B arena alloc)
+05-12 01:16:16.762   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@b3233f1
+05-12 01:16:16.880   873   902 D CoreBackPreview: Window{5b78714 u0 Application Not Responding: system}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.WindowOnBackInvokedDispatcher$OnBackInvokedCallbackWrapper@d99bbd6, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+05-12 01:16:17.451 32226 32226 W macarebygroupce: Verification of long androidx.compose.material3.TextFieldColors.supportingTextColor-XeAY9LY$material3_release(boolean, boolean, boolean) took 365.214ms (52.02 bytecodes/s) (0B arena alloc)
+05-12 01:16:17.492   873   873 W Looper  : Drained
+05-12 01:16:17.823 32226 32226 W macarebygroupce: Verification of void androidx.compose.material3.TextFieldKt.TextFieldLayout(androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function3, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, boolean, float, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int, int) took 237.784ms (13865.49 bytecodes/s) (0B arena alloc)
+05-12 01:16:17.936 32226 32226 W macarebygroupce: Verification of int androidx.compose.material3.TextFieldKt.access$calculateHeight-mKXJcVc(int, int, int, int, int, int, int, int, float, long, float, androidx.compose.foundation.layout.PaddingValues) took 106.870ms (46.79 bytecodes/s) (0B arena alloc)
+05-12 01:16:18.957   873   888 W system_server: Suspending all threads took: 59.436ms
+05-12 01:16:19.062   873   902 W Looper  : Slow dispatch took 2920ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:19.076   873  1014 I InputDispatcher: PointerEventDispatcher0 spent 2126ms processing MotionEvent
+05-12 01:16:19.080   873   902 I Choreographer: Skipped 122 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:19.132   873  2352 I HWUI    : Davey! duration=4346ms; Flags=1, FrameTimelineVsyncId=1695843, IntendedVsync=113775697864724, Vsync=113777197864484, InputEventId=0, HandleInputStart=113777457482473, AnimationStart=113777458208273, PerformTraversalsStart=113777458744073, DrawStart=113779878712473, FrameDeadline=113775714531390, FrameStartTime=113777211527673, FrameInterval=16666664, WorkloadTarget=16666666, SyncQueued=113779913618073, SyncStart=113779972579173, IssueDrawCommandsStart=113779972937473, SwapBuffers=113780049656473, FrameCompleted=113780103760373, DequeueBufferDuration=70100, QueueBufferDuration=523500, GpuCompleted=113780103760373, SwapBuffersCompleted=113780052073673, DisplayPresentTime=288234774267429856, CommandSubmissionCompleted=113780049656473, 
+05-12 01:16:19.356  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:19.384  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.418  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.481   873   902 W Looper  : Slow dispatch took 401ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:19.488  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.564  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.679  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.718  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.723   873   902 W Looper  : Slow dispatch took 234ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:19.757 32226 32226 W macarebygroupce: Verification of kotlin.Unit androidx.compose.foundation.text.selection.TextFieldSelectionManager_androidKt.contextMenuBuilder$lambda$15(androidx.compose.runtime.State, androidx.compose.foundation.text.selection.TextFieldSelectionManager, androidx.compose.foundation.contextmenu.ContextMenuState, androidx.compose.foundation.contextmenu.ContextMenuScope) took 218.273ms (407.74 bytecodes/s) (0B arena alloc)
+05-12 01:16:19.772  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:19.871   873  2184 I HWUI    : Davey! duration=2700ms; Flags=0, FrameTimelineVsyncId=1695927, IntendedVsync=113778081183694, Vsync=113780114516946, InputEventId=0, HandleInputStart=113780173343473, AnimationStart=113780173412273, PerformTraversalsStart=113780174118173, DrawStart=113780175728673, FrameDeadline=113780131197350, FrameStartTime=113780118437373, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113780175953573, SyncStart=113780190552473, IssueDrawCommandsStart=113780477133973, SwapBuffers=113780756795173, FrameCompleted=113780796781273, DequeueBufferDuration=106400, QueueBufferDuration=1532500, GpuCompleted=113780796781273, SwapBuffersCompleted=113780761185973, DisplayPresentTime=279227712447448064, CommandSubmissionCompleted=113780756795173, 
+05-12 01:16:19.983  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:20.221  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:20.242  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+05-12 01:16:20.247  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_261434100000.apk has no usable artifacts
+05-12 01:16:20.248   873   902 W Looper  : Drained
+05-12 01:16:20.408   873   888 I system_server: Background young concurrent mark compact GC freed 29MB AllocSpace bytes, 25(800KB) LOS objects, 39% free, 36MB/60MB, paused 111.684ms,49.823ms total 4.728s
+05-12 01:16:20.421  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+05-12 01:16:20.449  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+05-12 01:16:20.472  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+05-12 01:16:20.500  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+05-12 01:16:20.516  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261434100000.apk has no usable artifacts
+05-12 01:16:20.684  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261434100800.apk has no usable artifacts
+05-12 01:16:20.714  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:16:20.781  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:20.824 31887 31982 I PlayCommon: [194] Preparing logs for uploading
+05-12 01:16:20.829  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:20.836  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:16:20.846   873   992 D ActivityManager: sync unfroze 31887 com.android.vending for 6
+05-12 01:16:20.864  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:16:20.909  2164  2164 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:20.948  2164  2164 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:16:20.971  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:16:21.013  2164  2164 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:16:21.461  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:16:21.466  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:16:21.469 31887 31982 I PlayCommon: [194] Connecting to server for timestamp: https://play.googleapis.com/play/log/timestamp
+05-12 01:16:21.764   873   893 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 6210ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:16:21.816 32226 32226 W macarebygroupce: Verification of androidx.compose.runtime.State androidx.compose.animation.core.AnimateAsStateKt.animateValueAsState(java.lang.Object, androidx.compose.animation.core.TwoWayConverter, androidx.compose.animation.core.AnimationSpec, java.lang.Object, java.lang.String, kotlin.jvm.functions.Function1, androidx.compose.runtime.Composer, int, int) took 193.568ms (2572.74 bytecodes/s) (0B arena alloc)
+05-12 01:16:21.969   873  1014 W InputDispatcher: Window f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity is unresponsive: f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity is not responding. Waited 5007ms for MotionEvent
+05-12 01:16:21.972   873  1014 W InputDispatcher: Canceling events for f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity because it is unresponsive
+05-12 01:16:22.101   873  1014 I WindowManager: ANR in Window{f00361f u0 com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity}. Reason:Input dispatching timed out (f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity is not responding. Waited 5007ms for MotionEvent).
+05-12 01:16:22.221   873 32600 D ActivityManager: created ANR temporary file:/data/anr/temp_anr_5452323187920476440.txt
+05-12 01:16:22.224   873 32600 I ActivityManager: Collecting stacks for pid 32226 into temporary file temp_anr_5452323187920476440.txt
+05-12 01:16:22.472 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.Modifier$Node androidx.compose.ui.draw.DrawWithContentElement.create() took 136.565ms (51.26 bytecodes/s) (0B arena alloc)
+05-12 01:16:22.234   873   873 W AnrMainProcessD: type=1400 audit(0.0:3210): avc:  denied  { read } for  name="transactions" dev="binder" ino=1048588 scontext=u:r:system_server:s0 tcontext=u:object_r:binderfs_logs_transactions:s0 tclass=file permissive=0
+05-12 01:16:22.578   873   902 W Looper  : Slow dispatch took 851ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:22.696   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+05-12 01:16:22.696  1331  1343 W m.android.phone: Suspending all threads took: 191.273ms
+05-12 01:16:22.704   873   901 W Looper  : Slow dispatch took 505ms android.fg app=system_server main=false group=FOREGROUND h=android.os.Handler c=com.android.server.wm.AnrController$$ExternalSyntheticLambda0@4b3a99a m=0
+05-12 01:16:22.705   873   901 W Looper  : Slow delivery took 484ms android.fg app=system_server main=false group=FOREGROUND h=android.os.Handler c=com.android.server.net.NetworkManagementService$NetdUnsolicitedEventListener$$ExternalSyntheticLambda3@54852cb m=0
+05-12 01:16:22.753   873  1066 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+05-12 01:16:22.756   873  1066 D InetDiagMessage: Destroyed live tcp sockets for uids={10170} in 84ms
+05-12 01:16:22.890  1331  1331 W libbinder.Binder: Binder transaction to com.android.internal.telephony.ISub code 2 took 1020ms. Data bytes: 116 Reply bytes: 2364 Flags: 16
+05-12 01:16:23.051   873   902 I Choreographer: Skipped 71 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:23.069   873  2352 W libbinder.Binder: Binder transaction to com.android.internal.telephony.ITelephonyRegistry code 19 took 1238ms. Data bytes: 316 Reply bytes: 4 Flags: 18
+05-12 01:16:23.189 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.layout.MeasureResult androidx.compose.foundation.text.selection.SimpleLayoutKt$SimpleLayout$1$1.measure-3p2s80s(androidx.compose.ui.layout.MeasureScope, java.util.List, long) took 100.137ms (998.62 bytecodes/s) (0B arena alloc)
+05-12 01:16:23.238   873 32601 I ActivityManager: dumpStackTraces pids={1344=true, 1355=true, 1644=true, 2588=true, 2630=true, 2633=true, 9632=true, 19396=true, 28131=true, 28383=true, 28447=true, 28671=true, 28726=true, 28827=true, 29155=true, 29176=true, 29547=true, 29584=true, 29778=true, 30578=true, 30718=true, 31605=true, 31728=true, 31843=true, 31887=true, 31913=true, 32201=true}
+05-12 01:16:23.293   873 32601 I ActivityManager: Dumping to /data/anr/anr_2026-05-12-01-16-23-257
+05-12 01:16:24.126   873   873 W Looper  : Slow dispatch took 281ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=1
+05-12 01:16:24.128   873   873 W Looper  : Slow delivery took 315ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=7
+05-12 01:16:24.350   873   873 W Looper  : Slow dispatch took 221ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$ScreenTimeoutPolicyListenersContainer$$ExternalSyntheticLambda0@1da6954 m=0
+05-12 01:16:24.558   873  1976 I HWUI    : Davey! duration=2843ms; Flags=0, FrameTimelineVsyncId=1696178, IntendedVsync=113782647859692, Vsync=113782747859688, InputEventId=302379880, HandleInputStart=113782825182573, AnimationStart=113782825223373, PerformTraversalsStart=113782825492073, DrawStart=113782873918473, FrameDeadline=113782664526358, FrameStartTime=113782751717573, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113783525378973, SyncStart=113783526840773, IssueDrawCommandsStart=113783527406573, SwapBuffers=113785428245373, FrameCompleted=113785492394873, DequeueBufferDuration=249000, QueueBufferDuration=23321800, GpuCompleted=113785492394873, SwapBuffersCompleted=113785459921473, DisplayPresentTime=314412093130409127, CommandSubmissionCompleted=113785428245373, 
+05-12 01:16:24.811   873   902 W Looper  : Slow delivery took 1192ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:24.813   873   902 W Looper  : Slow dispatch took 1761ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:25.005 32226 32226 W macarebygroupce: Verification of void com.example.mamacarebygroupce.ui.screens.LoginScreenKt$$ExternalSyntheticLambda8.<init>(androidx.compose.runtime.MutableState) took 111.268ms (53.92 bytecodes/s) (0B arena alloc)
+05-12 01:16:25.155   873 32600 E android.os.Debug: Failed to get binder state info for pid: 32226 status: -2: Success
+05-12 01:16:25.175   873  2311 I HWUI    : Davey! duration=1491ms; Flags=0, FrameTimelineVsyncId=1696192, IntendedVsync=113782897850168, Vsync=113784081183454, InputEventId=253038190, HandleInputStart=113784114090973, AnimationStart=113784114873573, PerformTraversalsStart=113784343420973, DrawStart=113784343995473, FrameDeadline=113785514526244, FrameStartTime=113784089630873, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113784344428173, SyncStart=113785810279373, IssueDrawCommandsStart=113785811263273, SwapBuffers=113785837008073, FrameCompleted=113785855474173, DequeueBufferDuration=244300, QueueBufferDuration=11636300, GpuCompleted=113785851491273, SwapBuffersCompleted=113785855474173, DisplayPresentTime=288234774265398304, CommandSubmissionCompleted=113785837008073, 
+05-12 01:16:25.267   873   873 W Looper  : Slow dispatch took 125ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=7
+05-12 01:16:25.316   873 32600 I system_server: libdebuggerd_client: started dumping process 32226
+05-12 01:16:25.396   321   321 I tombstoned: registered intercept for pid 32226 and type kDebuggerdJavaBacktrace
+05-12 01:16:25.414   873  2352 W libbinder.Binder: Binder transaction to android.app.IActivityManager code 46 took 1109ms. Data bytes: 104 Reply bytes: 8 Flags: 16
+05-12 01:16:25.416 32226 32254 I macarebygroupce: Thread[2,tid=32254,WaitingInMainSignalCatcherLoop,Thread*=0x7abb87013f50,peer=0x2003e20,"Signal Catcher"]: reacting to signal 3
+05-12 01:16:25.417 32226 32254 I macarebygroupce: 
+05-12 01:16:25.439   873   902 W Looper  : Slow dispatch took 115ms android.ui app=system_server main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=null m=40
+05-12 01:16:25.468 32603 32603 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:16:25.610 32226 32226 W macarebygroupce: Verification of void androidx.compose.material.icons.Icons$Filled.<init>() took 212.841ms (18.79 bytecodes/s) (0B arena alloc)
+05-12 01:16:25.926 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.graphics.vector.ImageVector androidx.compose.material.icons.filled.VisibilityOffKt.getVisibilityOff(androidx.compose.material.icons.Icons$Filled) took 160.989ms (3782.86 bytecodes/s) (0B arena alloc)
+05-12 01:16:26.072   873   902 W Looper  : Slow dispatch took 349ms android.ui app=system_server main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=android.view.View$PerformClick@8f5d1f2 m=0
+05-12 01:16:26.255   873  2184 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 56
+05-12 01:16:26.275 32226 32226 W macarebygroupce: Verification of void androidx.compose.ui.graphics.vector.ImageVector$Builder.<init>(java.lang.String, float, float, float, float, long, int, int, kotlin.jvm.internal.DefaultConstructorMarker) took 136.934ms (343.23 bytecodes/s) (0B arena alloc)
+05-12 01:16:26.284   873   902 I Choreographer: Skipped 191 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:26.880   602   721 D AF::Track: interceptBuffer: took 624us to intercept 0 tracks
+05-12 01:16:26.968   602   721 D AF::Track: interceptBuffer: took 1873us to intercept 0 tracks
+05-12 01:16:27.113   602   721 D AudioFlinger: mixer(0x729390551790) throttle end: throttle time(3)
+05-12 01:16:27.220   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:27.220   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:27.353   602   721 D AF::Track: interceptBuffer: took 16331us to intercept 0 tracks
+05-12 01:16:27.406   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:27.407   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:27.546   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:27.546   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:27.693 32226 32226 W macarebygroupce: Verification of int androidx.compose.ui.graphics.StrokeCap.access$getRound$cp() took 135.342ms (22.17 bytecodes/s) (0B arena alloc)
+05-12 01:16:28.065   873   873 W Looper  : Slow dispatch took 394ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@1ec6c0 m=0
+05-12 01:16:28.116 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.graphics.StrokeCap androidx.compose.ui.graphics.StrokeCap.box-impl(int) took 346.729ms (17.30 bytecodes/s) (0B arena alloc)
+05-12 01:16:28.201   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:28.247   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:28.334   873   873 W Looper  : Slow dispatch took 267ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=1
+05-12 01:16:28.503   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:28.503   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:28.597 32226 32226 W macarebygroupce: Verification of void androidx.compose.ui.graphics.StrokeJoin$Companion.<init>(kotlin.jvm.internal.DefaultConstructorMarker) took 244.609ms (16.35 bytecodes/s) (0B arena alloc)
+05-12 01:16:28.918   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:28.918   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:29.070 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.graphics.vector.PathBuilder androidx.compose.ui.graphics.vector.PathBuilder.arcToRelative(float, float, float, boolean, boolean, float, float) took 100.949ms (188.21 bytecodes/s) (0B arena alloc)
+05-12 01:16:29.100   873   873 W Looper  : Slow dispatch took 567ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=null m=7
+05-12 01:16:29.202   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:29.203   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:29.305 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.graphics.vector.PathBuilder androidx.compose.ui.graphics.vector.PathBuilder.horizontalLineTo(float) took 100.080ms (109.91 bytecodes/s) (0B arena alloc)
+05-12 01:16:29.383   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:29.383   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:29.532   873   873 W Looper  : Slow dispatch took 261ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$ScreenTimeoutPolicyListenersContainer$$ExternalSyntheticLambda0@6294ff9 m=0
+05-12 01:16:29.616 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.graphics.vector.PathBuilder androidx.compose.ui.graphics.vector.PathBuilder.quadToRelative(float, float, float, float) took 131.044ms (83.94 bytecodes/s) (0B arena alloc)
+05-12 01:16:29.867   873   873 W Looper  : Slow dispatch took 290ms main app=system_server main=true group=FOREGROUND h=com.android.server.power.Notifier$NotifierHandler c=com.android.server.power.Notifier$$ExternalSyntheticLambda2@98b1b3e m=0
+05-12 01:16:30.406   554 32607 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:30.420   554  3287 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 9453632
+05-12 01:16:30.436   554 32607 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:30.440   554 32607 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+05-12 01:16:30.464   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+05-12 01:16:30.465   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+05-12 01:16:30.825 32226 32226 W macarebygroupce: Verification of void androidx.compose.ui.graphics.vector.ImageVector.<init>(java.lang.String, float, float, float, float, androidx.compose.ui.graphics.vector.VectorGroup, long, int, boolean, int) took 101.235ms (237.07 bytecodes/s) (0B arena alloc)
+05-12 01:16:30.871   873  1976 W ProcessStats: Tracking association SourceState{da71635 system/1000 ImpBg #20638} whose proc state 6 is better than process ProcessState{e6761ea com.android.vending/10153 pkg=com.android.vending} proc state 14 (0 skipped)
+05-12 01:16:30.877   873   873 W Looper  : Drained
+05-12 01:16:30.898   873   902 W Looper  : Slow dispatch took 4614ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:30.903   873  1014 I InputDispatcher: 5b78714 Application Not Responding: system spent 3559ms processing MotionEvent
+05-12 01:16:30.914   873  1014 I InputDispatcher: 5b78714 Application Not Responding: system spent 3444ms processing MotionEvent
+05-12 01:16:30.924   873  1014 I InputDispatcher: PointerEventDispatcher0 spent 3580ms processing MotionEvent
+05-12 01:16:30.934   873  1014 I InputDispatcher: PointerEventDispatcher0 spent 3464ms processing MotionEvent
+05-12 01:16:31.024   873  2311 I HWUI    : Davey! duration=3262ms; Flags=0, FrameTimelineVsyncId=1696206, IntendedVsync=113784131183452, Vsync=113787314516658, InputEventId=663339640, HandleInputStart=113787324220673, AnimationStart=113787324264273, PerformTraversalsStart=113787324359773, DrawStart=113787324717873, FrameDeadline=113785881183382, FrameStartTime=113787322580173, FrameInterval=16666665, WorkloadTarget=16666666, SyncQueued=113787343489673, SyncStart=113791936127573, IssueDrawCommandsStart=113791936448573, SwapBuffers=113791960053173, FrameCompleted=113791986369673, DequeueBufferDuration=54600, QueueBufferDuration=355600, GpuCompleted=113791986369673, SwapBuffersCompleted=113791973847473, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=113791960053173, 
+05-12 01:16:31.143 31887 31887 I Finsky  : [2] SCH: job service start with id 9483.
+05-12 01:16:31.164   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+05-12 01:16:31.164   873   902 D CoreBackPreview: Window{5b78714 u0 Application Not Responding: system}: Setting back callback null
+05-12 01:16:31.168   873  2311 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 56
+05-12 01:16:31.390   602   721 D AudioFlinger: mixer(0x729390551790) throttle end: throttle time(10)
+05-12 01:16:31.402  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:16:31.472  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:16:31.611   873  2405 D HWUI    : endAllActiveAnimators on 0x7abb4706a5f0 (RippleDrawable) with handle 0x7abb37081470
+05-12 01:16:31.624  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:31.637 31887 32610 I Finsky  : [233] SCH: Satisfied jobs for 9483 are: 12-1
+05-12 01:16:31.658   873   902 W Looper  : Slow dispatch took 710ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.AppNotRespondingDialog$1 c=null m=2
+05-12 01:16:31.659   873   902 I Choreographer: Skipped 318 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:31.676  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.684  2164  2164 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.724  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.747   321   321 I tombstoned: received crash request for pid 32226
+05-12 01:16:31.747   321   321 I tombstoned: found intercept fd 512 for pid 32226 and type kDebuggerdJavaBacktrace
+05-12 01:16:31.748 32226 32254 I macarebygroupce: Wrote stack traces to tombstoned
+05-12 01:16:31.748   321   321 W tombstoned: skipping tombstone file creation due to intercept
+05-12 01:16:31.767  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.785 32226 32226 W macarebygroupce: Verification of void androidx.compose.ui.graphics.ColorFilter.<clinit>() took 142.595ms (63.12 bytecodes/s) (0B arena alloc)
+05-12 01:16:31.789   873   904 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+05-12 01:16:31.799   873   902 W Looper  : Drained
+05-12 01:16:31.852  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.971 32226 32226 W macarebygroupce: Verification of android.graphics.BlendMode androidx.compose.ui.graphics.AndroidBlendMode_androidKt.toAndroidBlendMode-s9anfk8(int) took 179.719ms (2565.11 bytecodes/s) (0B arena alloc)
+05-12 01:16:31.990  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:31.996   873 32600 I system_server: libdebuggerd_client: done dumping process 32226
+05-12 01:16:32.052  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:32.071 31887 31982 W PlayCommon: [194] No account for auth token provided
+05-12 01:16:32.071 31887 31982 I PlayCommon: [194] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
+05-12 01:16:32.082   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.082   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.214   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.214   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.255   873 32600 E ActivityManager: Aborted stack trace dump (current primary pid=32226); deadline exceeded.
+05-12 01:16:32.257  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:32.322   873 32601 I ActivityManager: Collecting stacks for pid 873
+05-12 01:16:32.318   873   873 W AnrConsumer: type=1400 audit(0.0:3211): avc:  denied  { read } for  name="transactions" dev="binder" ino=1048588 scontext=u:r:system_server:s0 tcontext=u:object_r:binderfs_logs_transactions:s0 tclass=file permissive=0
+05-12 01:16:32.336   873 32601 E android.os.Debug: Failed to get binder state info for pid: 873 status: -2: Success
+05-12 01:16:32.384   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.385   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.416  2164 16119 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:32.434 31887 32608 I Finsky  : [232] SCH: Job 12-1 starting
+05-12 01:16:32.480   873 32601 I system_server: libdebuggerd_client: started dumping process 873
+05-12 01:16:32.482   321   321 I tombstoned: registered intercept for pid 873 and type kDebuggerdJavaBacktrace
+05-12 01:16:32.491  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+05-12 01:16:32.517 31887 31887 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+05-12 01:16:32.520   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.520   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.547  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_261434100000.apk has no usable artifacts
+05-12 01:16:32.580  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+05-12 01:16:32.587 31887 31982 I PlayCommon: [194] Successfully uploaded logs.
+05-12 01:16:32.616  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+05-12 01:16:32.647   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.647   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.647  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+05-12 01:16:32.652  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+05-12 01:16:32.657  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261434100000.apk has no usable artifacts
+05-12 01:16:32.746  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261434100800.apk has no usable artifacts
+05-12 01:16:32.762   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.762   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.772  2164 16119 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:16:32.782  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:32.783 31887 31887 I Finsky  : [2] [ContentSync] job started
+05-12 01:16:32.822  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:32.827  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:16:32.850  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:16:32.863  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:32.881   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.881   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:32.894  2164  5151 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:16:32.899  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:16:32.940  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:16:32.987   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:32.987   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.081 31887 32612 I Finsky  : [235] PSR: Package cache is empty, setup cache.
+05-12 01:16:33.089   873  2352 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 7586ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:16:33.103   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.103   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.236   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.237   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.343   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.359   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.483   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.484   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.594   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.604   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.710   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.710   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:33.968   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:33.992   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:34.017   873 32602 W ProcessCpuTracker: Failed to stat(/proc/32603): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+05-12 01:16:34.029   873 32602 W ProcessCpuTracker: Skipping unknown process pid 32603
+05-12 01:16:34.105   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:34.105   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:34.223   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:34.313 32226 32226 W macarebygroupce: Verification of androidx.compose.ui.draw.DrawResult androidx.compose.foundation.BorderModifierNode.drawGenericBorder(androidx.compose.ui.draw.CacheDrawScope, androidx.compose.ui.graphics.Brush, androidx.compose.ui.graphics.Outline$Generic, boolean, float) took 129.185ms (8344.62 bytecodes/s) (0B arena alloc)
+05-12 01:16:34.322   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:34.488   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:34.492   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:34.495   554  3287 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 9499328
+05-12 01:16:34.495   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+05-12 01:16:34.605   554 32609 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+05-12 01:16:34.606   554 32609 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+05-12 01:16:34.627   554 32609 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+05-12 01:16:34.632   554  3287 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+05-12 01:16:35.312 32614 32614 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:16:35.758 31887 32613 I Finsky  : [236] Wrote 1 rows to frosting DB
+05-12 01:16:35.781   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 873
+05-12 01:16:35.793   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 561
+05-12 01:16:35.794   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 32226
+05-12 01:16:35.795   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 565
+05-12 01:16:35.795   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 615
+05-12 01:16:35.795   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 623
+05-12 01:16:35.795   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 554
+05-12 01:16:35.795   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 602
+05-12 01:16:35.797   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 253
+05-12 01:16:35.806   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 248
+05-12 01:16:35.806   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 1141
+05-12 01:16:35.807   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 30
+05-12 01:16:35.813   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 315
+05-12 01:16:35.851   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 1115
+05-12 01:16:35.851   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 37
+05-12 01:16:35.851   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 592
+05-12 01:16:35.851   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 31217
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 31650
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 32506
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 18
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 19
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 256
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 264
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 544
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 545
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 29505
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 29851
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 30236
+05-12 01:16:35.852   873 32602 I ActivityManager: Skipping next CPU consuming process, not a java proc: 31593
+05-12 01:16:35.916 31887 32612 W Finsky  : [235] SLM: no metadata property com.android.vending.derived.apk.id found for shared library com.google.android.trichromelibrary_699813538:
+05-12 01:16:35.917 31887 32612 W Finsky  : [235] SLM: no metadata property com.android.vending.sdk.version.patch found for shared library com.google.android.trichromelibrary_699813538:
+05-12 01:16:36.826   873   902 W Looper  : Slow dispatch took 570ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:37.652   873   902 W Looper  : Slow delivery took 271ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.ErrorDialogController$$ExternalSyntheticLambda5@6c5d079 m=0
+05-12 01:16:37.727   873   902 W Looper  : Slow dispatch took 825ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.ErrorDialogController$$ExternalSyntheticLambda5@6c5d079 m=0
+05-12 01:16:37.737   873   902 E ActivityManager: App already has anr dialog: ProcessRecord{68e0aed 873:system/1000}
+05-12 01:16:37.775   873  2310 I ActivityManager: Force stopping com.example.mamacarebygroupce appid=10230 user=0: from pid 32620
+05-12 01:16:38.554   873  2310 I WindowManager:   Force removing ActivityRecord{88834317 u0 com.example.mamacarebygroupce/.MainActivity t129}
+05-12 01:16:38.954   873   991 W UsageStatsService: Unexpected activity event reported! (com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity event : 23 instanceId : 263182035)
+05-12 01:16:39.513  1177  1323 W Looper  : Slow delivery took 1438ms SysUiBg app=com.android.systemui main=false group=FOREGROUND h=com.android.systemui.appops.AppOpsControllerImpl$H c=com.android.systemui.appops.AppOpsControllerImpl$$ExternalSyntheticLambda0@9695dea m=0
+05-12 01:16:39.656   873   873 W Looper  : Slow delivery took 278ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=<recycled PooledLambda@e54d1be> m=0
+05-12 01:16:39.656   873   873 W Looper  : Slow dispatch took 214ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=<recycled PooledLambda@e54d1be> m=0
+05-12 01:16:39.662   873   873 W Looper  : Drained
+05-12 01:16:39.761   873   901 W Looper  : Drained
+05-12 01:16:39.764   873  2310 I ActivityManager: Killing 32226:com.example.mamacarebygroupce/u0a230 (adj 0): stop com.example.mamacarebygroupce due to from pid 32620
+05-12 01:16:40.183   873  2310 W ActivityTaskManager: Force removing ActivityRecord{123743188 u0 com.example.mamacarebygroupce/.MainActivity t129 f}}: app died, no saved state
+05-12 01:16:40.184   873  1014 W InputDispatcher: channel 'f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity' ~ Consumer closed input channel or an error occurred.  events=0xd
+05-12 01:16:40.184   873  1014 E InputDispatcher: channel 'f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity' ~ Channel is unrecoverably broken and will be disposed!
+05-12 01:16:40.217   546   546 I Zygote  : Process 32226 exited due to signal 9 (Killed)
+05-12 01:16:40.275   623   623 I adbd    : Remote process closed the socket (on MSG_PEEK)
+05-12 01:16:40.314   873  1707 I ImeTracker: com.example.mamacarebygroupce:68fcfe0d: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+05-12 01:16:40.376   873  1707 I ImeTracker: com.example.mamacarebygroupce:68fcfe0d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+05-12 01:16:40.781   873   873 W Looper  : Slow delivery took 388ms main app=system_server main=true group=FOREGROUND h=com.android.server.accessibility.AccessibilityManagerService$MainHandler c=<recycled PooledLambda@f223b8e> m=0
+05-12 01:16:40.957  1177  1241 V WindowManagerShell: Transition requested (#267): android.os.BinderProxy@97678db TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=129 effectiveUid=10230 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.example.mamacarebygroupce/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity} numActivities=0 lastActiveTime=113687150 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@17c6666} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=null capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatMode=undefinedundefined} topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 267 }
+05-12 01:16:41.213  1177  1241 V ShellDesktopMode: DesktopTasksController: handleRequest request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=129 effectiveUid=10230 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.example.mamacarebygroupce/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity} numActivities=0 lastActiveTime=113687150 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@17c6666} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=true lastNonFullscreenBounds=null capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 0, 0) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatMode=undefinedundefined} topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 267 }
+05-12 01:16:41.357  1177  1241 V ShellDesktopMode: DesktopTasksController: skipping handleRequest reason=triggerTask's display doesn't support desktop mode
+05-12 01:16:41.589   873  1119 D BackgroundInstallControlService: Package event received: 0
+05-12 01:16:41.795   873   873 W Looper  : Slow dispatch took 380ms main app=system_server main=true group=FOREGROUND h=android.os.Handler c=<recycled PooledLambda@e54d1be> m=0
+05-12 01:16:41.796   873   873 W Looper  : Drained
+05-12 01:16:41.874   873   917 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10230/pid_32226
+05-12 01:16:42.317   873  2310 D ActivityManager: quick sync unfreeze 32201 for 1
+05-12 01:16:42.524   321   321 I tombstoned: intercept for pid 873 and type kDebuggerdJavaBacktrace terminated: due to timeout
+05-12 01:16:42.591   873 32601 E system_server: libdebuggerd_client: tombstoned reported failure: 
+05-12 01:16:42.984   873 32601 W ActivityManager: Dumping Java threads failed, initiating native stack dump.
+05-12 01:16:42.982   873   873 W AnrConsumer: type=1400 audit(0.0:3212): avc:  denied  { read } for  name="transactions" dev="binder" ino=1048588 scontext=u:r:system_server:s0 tcontext=u:object_r:binderfs_logs_transactions:s0 tclass=file permissive=0
+05-12 01:16:43.552  1331  1475 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+05-12 01:16:43.557  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:43.699   873 32601 I system_server: libdebuggerd_client: started dumping process 873
+05-12 01:16:43.707   321   321 I tombstoned: registered intercept for pid 873 and type kDebuggerdNativeBacktrace
+05-12 01:16:43.747  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:43.755  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:43.761  1331  1475 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+05-12 01:16:43.766   873   873 I libc    : Requested dump for pid 873 (system_server)
+05-12 01:16:43.789  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:43.849  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:43.872 32201 32439 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.photos/shared_prefs/com.google.android.apps.photos.accountproperties.impl.AccountPropertiesManagerImpl.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 9, <128: 15, <256: 9, <512: 1, <1024: 0, <2048: 1, <4096: 0, <8192: 0, <16384: 0, >=16384: 1]
+05-12 01:16:44.113  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:44.128  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:44.152   873  1014 I WindowManager: WINDOW DIED Window{f00361f u0 com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity}
+05-12 01:16:44.153  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:44.159   873  1014 W InputDispatcher: Not sending touch gesture to 1d88d27 ActivityRecordInputSink com.example.mamacarebygroupce/.MainActivity because it has config NO_INPUT_CHANNEL
+05-12 01:16:44.192   873  2311 I WindowManager: WIN DEATH: Window{f00361f u0 com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity EXITING}
+05-12 01:16:44.199  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:44.219   873  2310 D ActivityManager: sync unfroze 32201 com.google.android.apps.photos for 12
+05-12 01:16:44.223  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_all_locale_splits.odex) is kOatUpToDate with filter 'speed' executable 'false'
+05-12 01:16:44.224  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+05-12 01:16:44.281  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_261434100000.apk has no usable artifacts
+05-12 01:16:44.297   873  2310 I ActivityManager: PendingStartActivityUids startActivity to updateOomAdj delay:1980ms, uid:10170
+05-12 01:16:44.298   873  1453 W libbinder.Binder: Binder transaction to android.window.IWindowOrganizerController code 4 took 2361ms. Data bytes: 132 Reply bytes: 4 Flags: 18
+05-12 01:16:44.300   873  2310 W ProcessStats: Tracking association SourceState{d85a899 com.google.android.gms.persistent/10155 BTop #20639} whose proc state 2 is better than process ProcessState{44f8ea4 com.google.android.adservices.api/10214 pkg=com.google.android.adservices.api} proc state 4 (0 skipped)
+05-12 01:16:44.301  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+05-12 01:16:44.305  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+05-12 01:16:44.321  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-VisionOcr.optional_253434100000.apk has no usable artifacts
+05-12 01:16:44.344  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+05-12 01:16:44.372  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261434100000.apk has no usable artifacts
+05-12 01:16:44.376  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261434100800.apk has no usable artifacts
+05-12 01:16:44.422   873  2310 I AppsFilter: interaction: PackageSetting{e3b27e2 com.android.microdroid.empty_payload/10225} -> PackageSetting{ddd68fa com.example.mamacarebygroupce/10230} BLOCKED
+05-12 01:16:44.422   873  2310 I AppsFilter: interaction: PackageSetting{1216630 com.mamacare.app/10227} -> PackageSetting{ddd68fa com.example.mamacarebygroupce/10230} BLOCKED
+05-12 01:16:44.434   873  1119 D BackgroundInstallControlService: Package event received: 0
+05-12 01:16:44.435  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitOcrCommon.optional_253434100800.apk has no usable artifacts
+05-12 01:16:44.436   873   902 W Looper  : Slow dispatch took 6708ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=null m=2
+05-12 01:16:44.467   873  2184 V ActivityManager: Got obituary of 32226:com.example.mamacarebygroupce
+05-12 01:16:44.469  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/B3ED91DEC21F0EB5284BE10D982ABEAAC45F5C48/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:44.507   873  2310 W libbinder.Binder: Binder transaction to android.app.IActivityManager code 1598246212 took 7197ms. Data bytes: 224 Reply bytes: 4 Flags: 16
+05-12 01:16:44.509   873  1119 D BackgroundInstallControlService: Package event received: 0
+05-12 01:16:44.513   321   321 I tombstoned: received crash request for pid 873
+05-12 01:16:44.545  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/3C99312020F0F0D70782F583B896FDDF9030AAF4/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:44.569   873  1119 D BackgroundInstallControlService: Package event received: 0
+05-12 01:16:44.590   873  1014 W InputDispatcher: Not sending touch gesture to 1d88d27 ActivityRecordInputSink com.example.mamacarebygroupce/.MainActivity because it has config NO_INPUT_CHANNEL
+05-12 01:16:44.590   873   902 W Looper  : Slow dispatch took 100ms android.ui app=system_server main=false group=TOP_APP h=android.view.ViewRootImpl$ViewRootHandler c=android.view.ViewRootImpl$10@7068908 m=0
+05-12 01:16:44.590   873   902 I Choreographer: Skipped 451 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:44.593   873   902 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@fb8f8a1
+05-12 01:16:44.593   873   902 D CoreBackPreview: Window{51caf4b u0 Application Not Responding: system}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.WindowOnBackInvokedDispatcher$OnBackInvokedCallbackWrapper@b091ac6, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+05-12 01:16:44.677   873   904 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+05-12 01:16:44.716   321   321 E tombstoned: Traces for pid 873 written to: trace_05
+05-12 01:16:44.718   873   884 I system_server: Wrote stack traces to tombstoned
+05-12 01:16:44.718   873   884 I system_server: Thread[2,tid=884,WaitingInMainSignalCatcherLoop,Thread*=0x7abb8700d010,peer=0x2006fd0,"Signal Catcher"]: reacting to signal 3
+05-12 01:16:44.718   873   884 I system_server: 
+05-12 01:16:44.909   873  2109 W libbinder.Binder: Binder transaction to com.android.internal.telephony.ITelephonyRegistry code 8 took 1800ms. Data bytes: 804 Reply bytes: 4 Flags: 18
+05-12 01:16:44.925   873   902 W Looper  : Slow dispatch took 335ms android.ui app=system_server main=false group=TOP_APP h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@203675b m=0
+05-12 01:16:45.016  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-Appsearch.optional_261434100800.apk has no usable artifacts
+05-12 01:16:45.077   873  2109 I HWUI    : Davey! duration=7867ms; Flags=1, FrameTimelineVsyncId=1696435, IntendedVsync=113798097849560, Vsync=113805614515926, InputEventId=0, HandleInputStart=113805631389873, AnimationStart=113805631441473, PerformTraversalsStart=113805631508973, DrawStart=113805851411173, FrameDeadline=113798114516226, FrameStartTime=113805628945073, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=113805914523273, SyncStart=113805928998273, IssueDrawCommandsStart=113805929515973, SwapBuffers=113805946624273, FrameCompleted=113805979473973, DequeueBufferDuration=62500, QueueBufferDuration=364800, GpuCompleted=113805979473973, SwapBuffersCompleted=113805949346373, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=113805946624273, 
+05-12 01:16:45.140 32631 32631 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+05-12 01:16:45.183  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+05-12 01:16:45.197   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.204   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.297  1344  1344 D b/417220811: invalidateLoadedTasks - previous requestLoadId: -1
+05-12 01:16:45.385   873  1707 W libbinder.Binder: Binder transaction to android.app.IActivityManager code 78 took 1813ms. Data bytes: 108 Reply bytes: 0 Flags: 17
+05-12 01:16:45.385   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.386   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.388   873   991 D IntervalStats: Unable to parse usage stats packages: [245]
+05-12 01:16:45.388   873   991 D IntervalStats: Unable to parse event packages: [245]
+05-12 01:16:45.395   873   904 W ActivityManager: setHasOverlayUi called on unknown pid: 32226
+05-12 01:16:45.396   873  2310 W ActivityTaskManager: callingPackage for (uid=2000, pid=32633) has no WPC
+05-12 01:16:45.402   873  2310 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 task null, skipping
+05-12 01:16:45.403   873  2310 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533
+05-12 01:16:45.409   873  2310 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@b4c71457 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+05-12 01:16:45.417   873  2310 W TransitionChain: Combining startAct into #267(CLOSE|R|0x0) from appDied
+05-12 01:16:45.420   873  2310 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 task null, skipping
+05-12 01:16:45.420   873  2310 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533
+05-12 01:16:45.427   873  2310 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=null activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 task null, skipping
+05-12 01:16:45.428   873  2310 V WindowManager: TaskLaunchParamsModifier:phase=3 task=null activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@116558533 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 non-freeform-task-display-area display-area=DefaultTaskDisplayArea@116558533 skip-bounds-fullscreen
+05-12 01:16:45.431  2164  5151 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BBB8ADBA11F43674FC873CF50B06D4CFE87E958C/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+05-12 01:16:45.471  2164  5151 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/CE973E4DE823F0AA69070767A9FABB590DDD455C/the.apk has no usable artifacts
+05-12 01:16:45.482 32201 32201 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+05-12 01:16:45.482 32201 32201 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+05-12 01:16:45.495  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+05-12 01:16:45.498  2164  5151 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-MlkitBarcodeUi.optional_261434100800.apk has no usable artifacts
+05-12 01:16:45.520   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.520   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.520   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.521   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.521   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.524   873   991 D IntervalStats: Unable to parse usage stats packages: [245, 260]
+05-12 01:16:45.524  1331  1331 D CarrierSvcBindHelper: onHandleForceStop: [com.example.mamacarebygroupce]
+05-12 01:16:45.525   873   991 D IntervalStats: Unable to parse event packages: [260]
+05-12 01:16:45.525  1331  1331 D CarrierSvcBindHelper: No carrier app for: 0
+05-12 01:16:45.526   873   991 V Configuration: Updating configuration, locales updated from [] to [en_US]
+05-12 01:16:45.527   873   991 D IntervalStats: Unable to parse usage stats packages: [260]
+05-12 01:16:45.527   873   991 D IntervalStats: Unable to parse event packages: [260]
+05-12 01:16:45.566   873  2310 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{3ad894e #130 type=standard A=10230:com.example.mamacarebygroupce} activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 not entering desktop mode, skipping
+05-12 01:16:45.567   873  2310 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{3ad894e #130 type=standard A=10230:com.example.mamacarebygroupce} activity=ActivityRecord{1925712 u0 com.example.mamacarebygroupce/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@116558533 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@116558533 skip-bounds-fullscreen
+05-12 01:16:45.715   873 32601 E system_server: libdebuggerd_client: failed to read status response from tombstoned: Try again
+05-12 01:16:45.717   321   321 I tombstoned: intercept for pid 873 and type kDebuggerdNativeBacktrace terminated: due to input
+05-12 01:16:45.737   873  2185 W FastPrintWriter: Write failure
+05-12 01:16:45.737   873  2185 W FastPrintWriter: java.io.IOException: write failed: EPIPE (Broken pipe)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.flushBytesLocked(FastPrintWriter.java:355)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.flushLocked(FastPrintWriter.java:378)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.appendLocked(FastPrintWriter.java:343)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.internal.util.FastPrintWriter.write(FastPrintWriter.java:601)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:507)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.util.IndentingPrintWriter.write(IndentingPrintWriter.java:238)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:507)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.IndentingPrintWriter.write(IndentingPrintWriter.java:114)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.IndentingPrintWriter.write(IndentingPrintWriter.java:89)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.write(PrintWriter.java:559)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.append(PrintWriter.java:1089)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.append(PrintWriter.java:61)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.appendJustified(Formatter.java:3253)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.print(Formatter.java:3243)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.printString(Formatter.java:3216)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.util.Formatter$FormatSpecifier.print(Formatter.java:3093)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.util.Formatter.format(Formatter.java:2704)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.format(PrintWriter.java:992)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at java.io.PrintWriter.printf(PrintWriter.java:889)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpFileStatuses(DumpHelper.java:199)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpSecondaryDex(DumpHelper.java:167)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.DumpHelper.dumpPackage(DumpHelper.java:134)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.art.ArtManagerLocal.dumpPackage(ArtManagerLocal.java:1142)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.pm.DexOptHelper.dumpDexoptState(DexOptHelper.java:176)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.pm.ComputerEngine.dump(ComputerEngine.java:3122)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.pm.DumpHelper.doDump(DumpHelper.java:527)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.dump(PackageManagerService.java:6759)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.os.Binder.doDump(Binder.java:1104)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.os.Binder.dump(Binder.java:1094)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.os.Binder.onTransact(Binder.java:940)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4666)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6705)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.os.Binder.execTransactInternal(Binder.java:1478)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at android.os.Binder.execTransact(Binder.java:1418)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: Caused by: android.system.ErrnoException: write failed: EPIPE (Broken pipe)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.Linux.writeBytes(Native Method)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.Linux.write(Linux.java:338)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:954)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:448)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+05-12 01:16:45.737   873  2185 W FastPrintWriter: 	... 35 more
+05-12 01:16:45.741   873  2185 W libbinder.Binder: Binder transaction to android.content.pm.IPackageManager code 1598311760 took 10404ms. Data bytes: 80 Reply bytes: 4 Flags: 16
+05-12 01:16:45.806   873 32601 W ActivityManager: Native stack dump failed!
+05-12 01:16:45.811   873 32601 E ActivityManager: Aborting stack trace dump (current firstPid=873); deadline exceeded.
+05-12 01:16:45.828 32201 32206 I oid.apps.photos: Background concurrent mark compact GC freed 740KB AllocSpace bytes, 16(832KB) LOS objects, 49% free, 5612KB/10MB, paused 9.673ms,329.999ms total 44.205s
+05-12 01:16:45.860   873  2310 I ActivityTaskManager: Add Task{f8618c2 #129 type=standard A=10230:com.example.mamacarebygroupce} to hidden list because adding Task{3ad894e #130 type=standard A=10230:com.example.mamacarebygroupce}
+05-12 01:16:45.863   873  2310 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.example.mamacarebygroupce/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+05-12 01:16:45.929   873  1353 D CompatChangeReporter: Compat change id reported: 309578419; UID 10230; state: ENABLED
+05-12 01:16:46.385  1177  1278 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@b06f9d8
+05-12 01:16:46.510   873  1136 D CoreBackPreview: Window{3a43e98 u0 Splash Screen com.example.mamacarebygroupce}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8540957, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+05-12 01:16:47.053  1177  1278 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+05-12 01:16:47.301   873 32601 W ProcessCpuTracker: Failed to stat(/proc/32627): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+05-12 01:16:47.305   873 32601 W ProcessCpuTracker: Skipping unknown process pid 32627
+05-12 01:16:47.328   873 32601 W ProcessCpuTracker: Failed to stat(/proc/32633): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+05-12 01:16:47.329   873 32601 W ProcessCpuTracker: Skipping unknown process pid 32633
+05-12 01:16:47.585   873  2310 W libbinder.Binder: Binder transaction to android.app.job.IJobScheduler code 9 took 1492ms. Data bytes: 84 Reply bytes: 8 Flags: 18
+05-12 01:16:47.657   873  2310 W JobInfo : Job 'com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskJobService#1043' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+05-12 01:16:47.786   873 32601 E ActivityManager: ANR in com.example.mamacarebygroupce (com.example.mamacarebygroupce/.MainActivity)
+05-12 01:16:47.786   873 32601 E ActivityManager: PID: 32226
+05-12 01:16:47.786   873 32601 E ActivityManager: Reason: Input dispatching timed out (f00361f com.example.mamacarebygroupce/com.example.mamacarebygroupce.MainActivity is not responding. Waited 5007ms for MotionEvent).
+05-12 01:16:47.786   873 32601 E ActivityManager: Parent: com.example.mamacarebygroupce/.MainActivity
+05-12 01:16:47.786   873 32601 E ActivityManager: ErrorId: 24050464-fb13-4047-9bb4-2af6c667311e
+05-12 01:16:47.786   873 32601 E ActivityManager: Frozen: false
+05-12 01:16:47.786   873 32601 E ActivityManager: Load: 28.29 / 25.99 / 15.78
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- Output from /proc/pressure/memory -----
+05-12 01:16:47.786   873 32601 E ActivityManager: some avg10=3.31 avg60=3.47 avg300=5.25 total=474104759
+05-12 01:16:47.786   873 32601 E ActivityManager: full avg10=0.36 avg60=0.92 avg300=1.89 total=306962460
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- End output from /proc/pressure/memory -----
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- Output from /proc/pressure/cpu -----
+05-12 01:16:47.786   873 32601 E ActivityManager: some avg10=84.58 avg60=83.66 avg300=74.47 total=7411910195
+05-12 01:16:47.786   873 32601 E ActivityManager: full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- End output from /proc/pressure/cpu -----
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- Output from /proc/pressure/io -----
+05-12 01:16:47.786   873 32601 E ActivityManager: some avg10=4.89 avg60=10.72 avg300=11.70 total=594464873
+05-12 01:16:47.786   873 32601 E ActivityManager: full avg10=0.32 avg60=1.26 avg300=1.25 total=173252887
+05-12 01:16:47.786   873 32601 E ActivityManager: ----- End output from /proc/pressure/io -----
+05-12 01:16:47.786   873 32601 E ActivityManager: 
+05-12 01:16:47.786   873 32601 E ActivityManager: CPU usage from 140ms to 23176ms later (2026-05-12 01:16:22.798 to 2026-05-12 01:16:45.813):
+05-12 01:16:47.786   873 32601 E ActivityManager:   78% 873/system_server: 7% user + 71% kernel / faults: 10729 minor 58 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   56% 561/android.hardware.sensors-service.multihal: 0% user + 56% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   31% 615/surfaceflinger: 0.3% user + 31% kernel / faults: 16 minor 3 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   29% 565/android.hardware.graphics.composer3-service.ranchu: 0% user + 29% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   28% 623/adbd: 0.3% user + 28% kernel / faults: 6557 minor 24 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   21% 31887/com.android.vending: 1.5% user + 19% kernel / faults: 1291 minor 4339 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   10% 32201/com.google.android.apps.photos: 0.2% user + 10% kernel / faults: 152 minor 3333 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   5% 602/audioserver: 0.3% user + 4.7% kernel / faults: 7 minor
+05-12 01:16:47.786   873 32601 E ActivityManager:   5% 1177/com.android.systemui: 0.3% user + 4.7% kernel / faults: 711 minor 17 major
+05-12 01:16:47.786   873 32601 E ActivityManager:   3.8% 554/android.hardware.audio.service: 0% user + 3.8% kernel / faults: 7 minor
+05-12 01:16:47.786   873 32601 E ActivityManager: 96% TOTAL: 5.7% user + 85% kernel + 0.5% iowait + 3.9% softirq
+05-12 01:16:47.786   873 32601 E ActivityManager: CPU usage from 7220ms to 11668ms later (2026-05-12 01:16:29.859 to 2026-05-12 01:16:34.378) with 98% awake:
+05-12 01:16:47.786   873 32601 E ActivityManager:   83% 873/system_server: 0% user + 83% kernel / faults: 866 minor 15 major
+05-12 01:16:47.786   873 32601 E ActivityManager:     36% 32602/AnrAuxiliaryTas: 2.4% user + 34% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     21% 884/Signal Catcher: 1.2% user + 20% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     5.3% 989/SensorService: 0% user + 5.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     4.9% 902/android.ui: 0% user + 4.9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     4% 1408/binder:873_8: 0% user + 4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     3.2% 873/system_server: 0% user + 3.2% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     2.4% 2352/binder:873_20: 0% user + 2.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.6% 1700/binder:873_C: 0% user + 1.6% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.2% 1154/binder:873_6: 0.4% user + 0.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.8% 1560/PowerStatsServi: 0% user + 0.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.8% 1708/binder:873_F: 0% user + 0.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.8% 1856/binder:873_10: 0% user + 0.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.8% 2185/binder:873_1B: 0.4% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.8% 2187/binder:873_1C: 0% user + 0.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 921/LowMemThread: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 925/batterystats-ha: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1130/AdServicesManag: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1136/binder:873_4: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1137/binder:873_5: 0.4% user + 0% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1145/android.perm: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1160/RangingServiceH: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1162/ackgroundThread: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1165/SyncManager: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1273/EmergencyAfford: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1405/ConnectionSvrFo: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1412/binder:873_9: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1453/binder:873_A: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1454/binder:873_B: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1577/AdbDebuggingMan: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1617/StorageUserConn: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1706/binder:873_D: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1707/binder:873_E: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1901/AsyncQueryWorke: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 1930/binder:873_11: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.4% 2182/binder:873_19: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   60% 561/android.hardware.sensors-service.multihal: 0% user + 60% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     53% 582/android.hardwar: 0% user + 53% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     6.5% 583/android.hardwar: 0% user + 6.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   68% 32226/com.example.mamacarebygroupce: 12% user + 55% kernel / faults: 42 minor
+05-12 01:16:47.786   873 32601 E ActivityManager:     63% 32226/macarebygroupce: 11% user + 52% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     5.1% 32258/Jit thread pool: 1.5% user + 3.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   60% 31887/com.android.vending: 5.1% user + 55% kernel / faults: 459 minor 473 major
+05-12 01:16:47.786   873 32601 E ActivityManager:     25% 31899/HeapTaskDaemon: 3% user + 22% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     10% 32612/libraries-threa: 1.5% user + 9.2% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     5.6% 31900/ReferenceQueueD: 0% user + 5.6% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.5% 31902/FinalizerWatchd: 0% user + 0.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:    +0% 32613/Db-frosting.db: 0% user + 0% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:    +0% 32616/BlockingExecuto: 0% user + 0% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   23% 565/android.hardware.graphics.composer3-service.ranchu: 0% user + 23% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     20% 688/_thread: 0% user + 20% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     2.5% 591/binder:565_1: 0% user + 2.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   21% 615/surfaceflinger: 0.7% user + 20% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     4.1% 636/binder:615_1: 0.3% user + 3.7% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     3% 942/binder:615_4: 0% user + 3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     2.6% 637/binder:615_2: 0% user + 2.6% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     2.2% 758/binder:615_3: 0% user + 2.2% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.8% 615/surfaceflinger: 0.3% user + 1.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.8% 710/TimerDispatch: 0% user + 1.8% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.5% 650/RenderEngine: 0% user + 1.5% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.1% 713/RegionSampling: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.1% 943/binder:615_5: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 712/appSf: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 716/surfaceflinger: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   14% 623/adbd: 0.3% user + 13% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     4.9% 623/adbd: 0% user + 4.9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     3.7% 30205/adbd: 0% user + 3.7% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     3% 30204/adbd: 0% user + 3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.1% 30237/shell svc 30236: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   10% 554/android.hardware.audio.service: 0% user + 10% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     6.3% 3287/HwBinder:554_3: 0% user + 6.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   9.4% 602/audioserver: 0.3% user + 9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     8.3% 721/AudioOut_D: 0% user + 8.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 686/ApmOutput: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   2.7% 253/lmkd: 0.6% user + 2.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     3.1% 253/lmkd: 0.9% user + 2.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   1.2% 248/logd: 0.6% user + 0.6% kernel / faults: 4 minor
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.9% 262/logd.writer: 0.6% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 30242/logd.reader.per: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   1.4% 1141/ot-daemon: 0% user + 1.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.9% 30/ksoftirqd/1: 0% user + 0.9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.9% 315/jbd2/dm-56-8: 0% user + 0.9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   1.1% 1115/android.hardware.biometrics.fingerprint-service.ranchu: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     1.1% 1121/binder:1115_1: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.6% 37/ksoftirqd/2: 0% user + 0.6% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.7% 592/android.hardware.threadnetwork-service: 0% user + 0.7% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.9% 31217/kworker/2:5-virtio_vsock: 0% user + 0.9% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   1% 31650/kworker/u23:2-fscrypt_read_queue: 0% user + 1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   1.1% 32506/kworker/1:6H-kblockd: 0% user + 1.1% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 18/rcu_preempt: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 19/rcuog/0: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 256/psimon: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 264/qemu-props: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 544/netd: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 574/netd: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.3% 545/statsd: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:     0.3% 550/statsd.writer: 0% user + 0.3% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.4% 29505/kworker/u18:1-events_unbound: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.4% 29851/kworker/u23:3-fscrypt_read_queue: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.4% 30236/logcat: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager:   0.4% 31593/kworker/u23:0-fscrypt_read_queue: 0% user + 0.4% kernel
+05-12 01:16:47.786   873 32601 E ActivityManager: 95% TOTAL: 5.1% user + 84% kernel + 1.1% iowait + 5% softirq
+05-12 01:16:47.918   873 32641 I DropBoxManagerService: add tag=data_app_anr isTagEnabled=true flags=0x6
+05-12 01:16:47.965   873 32601 D ActivityManager: Completed ANR of com.example.mamacarebygroupce in 25403ms, latency 458ms
+05-12 01:16:48.256   873  1762 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+05-12 01:16:48.333 32201 32439 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.photos/shared_prefs/com.google.android.apps.photos.accountproperties.impl.AccountPropertiesManagerImpl.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 9, <128: 15, <256: 9, <512: 1, <1024: 1, <2048: 1, <4096: 0, <8192: 0, <16384: 0, >=16384: 1]
+05-12 01:16:50.077  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+05-12 01:16:50.203  2164  5151 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~smFAS38NXsksBakONnrrPg==/com.google.android.gms-Lp5CJbysyPCQ_3eJsM8z0g==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'

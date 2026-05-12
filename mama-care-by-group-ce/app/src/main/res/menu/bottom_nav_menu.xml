@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="HOME" />
+    <item
+        android:id="@+id/nav_pregnancy"
+        android:icon="@drawable/ic_pregnancy"
+        android:title="PREGNANCY" />
+    <item
+        android:id="@+id/nav_visits"
+        android:icon="@drawable/ic_calendar"
+        android:title="VISITS" />
+    <item
+        android:id="@+id/nav_risk"
+        android:icon="@drawable/ic_risk"
+        android:title="RISK" />
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/ic_person"
+        android:title="ACCOUNT" />
+</menu>

@@ -1,0 +1,73 @@
+CREATE TABLE UserEntity (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    fullName TEXT NOT NULL,
+    email TEXT NOT NULL,
+    password TEXT NOT NULL DEFAULT '',
+    phoneNumber TEXT NOT NULL,
+    location TEXT NOT NULL,
+    countryOfOrigin TEXT NOT NULL,
+    countryOfResidence TEXT NOT NULL,
+    dueDate TEXT NOT NULL,
+    bloodGroup TEXT NOT NULL,
+    pregnancyWeek INTEGER NOT NULL DEFAULT 1,
+    riskLevel TEXT NOT NULL DEFAULT 'Low Risk',
+    lmpDate TEXT NOT NULL,
+    healthScore INTEGER NOT NULL DEFAULT 100,
+    nextVisit TEXT NOT NULL,
+    avatarUrl TEXT,
+    registeredDeviceId TEXT
+);
+
+CREATE TABLE AncVisitEntity (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    week INTEGER NOT NULL,
+    date TEXT NOT NULL,
+    purpose TEXT NOT NULL,
+    expectation TEXT NOT NULL,
+    isCompleted INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE TABLE VisitNoteEntity (
+    visitId TEXT PRIMARY KEY,
+    note TEXT NOT NULL
+);
+
+-- Queries
+getUser:
+SELECT * FROM UserEntity LIMIT 1;
+
+getUserByEmail:
+SELECT * FROM UserEntity WHERE email = ? AND password = ? LIMIT 1;
+
+checkEmailExists:
+SELECT COUNT(*) FROM UserEntity WHERE email = ?;
+
+insertUser:
+INSERT OR REPLACE INTO UserEntity(id, fullName, email, password, phoneNumber, location, countryOfOrigin, countryOfResidence, dueDate, bloodGroup, pregnancyWeek, riskLevel, lmpDate, healthScore, nextVisit, avatarUrl, registeredDeviceId)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+clearUser:
+DELETE FROM UserEntity;
+
+getVisits:
+SELECT * FROM AncVisitEntity ORDER BY week ASC;
+
+insertVisit:
+INSERT OR REPLACE INTO AncVisitEntity(week, date, purpose, expectation, isCompleted)
+VALUES (?, ?, ?, ?, ?);
+
+clearVisits:
+DELETE FROM AncVisitEntity;
+
+updateVisitStatus:
+UPDATE AncVisitEntity SET isCompleted = ? WHERE week = ?;
+
+getVisitNote:
+SELECT note FROM VisitNoteEntity WHERE visitId = ?;
+
+insertVisitNote:
+INSERT OR REPLACE INTO VisitNoteEntity(visitId, note)
+VALUES (?, ?);
+
+clearVisitNotes:
+DELETE FROM VisitNoteEntity;

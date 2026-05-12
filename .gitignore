@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup
+backup/
+
+# Compose / generated
+**/generated/
+# Private Session Files
+PROGRESS.md
+TEAM_ORCHESTRATION.md
+PRESENTATION_SCRIPT.md
+
+# Local Guardian Tools
+GUARDIAN_INTEGRATION_GUIDE.md
+HANDOFF.md
